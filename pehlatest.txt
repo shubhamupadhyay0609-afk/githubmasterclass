@@ -1,2 +1,5 @@
 It's my first testing file...
 my name is 
+U - untracked
+A - awared or staged
+C - commited
